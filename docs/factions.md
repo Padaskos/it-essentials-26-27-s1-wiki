@@ -25,3 +25,9 @@ The Outlanders are a group of warriors who come from different cultures and back
 
 
 // More ai generated content... Ain't no way I am smart like that to find all this info...
+
+## Importance of the Factions
+
+The different factions give For Honor its unique identity. Each faction has its own visual style, weapons and fighting techniques. This variety allows players to experience different types of medieval combat.
+
+// An update to the previouse commit
