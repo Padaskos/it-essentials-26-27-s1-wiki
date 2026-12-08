@@ -1,0 +1,6 @@
+#Moet ik comments er bij zetten?
+#Deze doet specifieke files
+klad.md
+
+#Deze gebruikt een wildcard om alles te negeren met de .log anotatie
+*.log
